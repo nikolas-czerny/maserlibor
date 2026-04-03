@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1400" viewBox="0 0 1200 1400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#101113"/><stop offset="100%" stop-color="#1c2228"/></linearGradient></defs>
+<rect width="1200" height="1400" fill="url(#g)"/>
+<circle cx="930" cy="240" r="220" fill="#d0b38a" opacity="0.18"/>
+<circle cx="260" cy="1160" r="250" fill="#d0b38a" opacity="0.08"/>
+<rect x="95" y="110" width="1010" height="1180" rx="44" fill="#171b20" stroke="#303842" stroke-width="3"/>
+<text x="600" y="500" fill="#eef4f8" font-family="Arial, sans-serif" font-size="98" font-weight="700" text-anchor="middle">LIBOR</text>
+<text x="600" y="620" fill="#efe3d0" font-family="Arial, sans-serif" font-size="98" font-weight="700" text-anchor="middle">MEJSTŘÍK</text>
+<text x="600" y="760" fill="#a8b3c0" font-family="Arial, sans-serif" font-size="38" text-anchor="middle">Sem doplnit reálnou portrétní / studiovou fotku maséra</text>
+<text x="600" y="840" fill="#a8b3c0" font-family="Arial, sans-serif" font-size="32" text-anchor="middle">z veřejných materiálů nebo přímo od klienta</text>
+</svg>
